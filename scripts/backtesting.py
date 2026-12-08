@@ -7,7 +7,7 @@ Computes regression (MAE, RMSE, MAPE) and event classification (Precision, Recal
 import os
 import sys
 import argparse
-from typing import Dict, Any, List, Tuple
+from typing import Dict, Any, List, Tuple, Optional, Optional, Optional, Optional
 
 import numpy as np
 import pandas as pd
